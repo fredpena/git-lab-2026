@@ -1,1 +1,3 @@
-# Mi primer repositorio Git
+## Estado del aprendizaje
+
+Fase 2 completada: entendí el staging area.
